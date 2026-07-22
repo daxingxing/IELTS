@@ -1,0 +1,28 @@
+{
+  "voices": {
+    "Dr. Kim": "en-GB-ThomasNeural",
+    "Alex": "en-GB-RyanNeural",
+    "Priya": "en-GB-SoniaNeural"
+  },
+  "default_voice": "en-US-JennyNeural",
+  "lines": [
+    ["Dr. Kim", "Come in, Alex, Priya. Let's check on your renewable energy presentation."],
+    ["Alex", "We were originally going to compare solar and wind power, but we've decided to focus on tidal energy instead, since there's a research centre nearby we can actually visit."],
+    ["Dr. Kim", "That's a good opportunity. Have you contacted them yet?"],
+    ["Priya", "Yes, we've arranged a site visit for next Tuesday."],
+    ["Dr. Kim", "Excellent. Who's presenting which section?"],
+    ["Alex", "I'll cover the technical side, how tidal turbines actually generate electricity. Priya was going to do the environmental impact section, but she's swapped with Sam from our group, so Priya's now doing the economic costs instead, and Sam's doing environmental impact."],
+    ["Dr. Kim", "Fine, as long as it's clear. What about visuals?"],
+    ["Priya", "We're using slides, and we managed to get some real turbine photos from the research centre, so we don't need to just use diagrams from textbooks."],
+    ["Dr. Kim", "Good, that'll make it more engaging. How long is the presentation meant to be?"],
+    ["Alex", "It was fifteen minutes originally, but the module coordinator emailed this morning saying it's now twenty minutes, to include more time for questions."],
+    ["Dr. Kim", "I'll keep that in mind when I'm in the audience. Have you thought about how you'll handle questions?"],
+    ["Priya", "We're splitting it so whoever covers a section handles questions on that part, but Alex will act as the main point of contact if a question doesn't fit cleanly into one section."],
+    ["Dr. Kim", "Sensible. And the report that goes with it, when is that due?"],
+    ["Alex", "The presentation is next Friday, but the written report isn't due until two weeks after that."],
+    ["Dr. Kim", "Good, that gives you time to incorporate feedback from the presentation itself."],
+    ["Priya", "Exactly, that's the plan."],
+    ["Dr. Kim", "One last thing, has anyone booked the seminar room with the right equipment?"],
+    ["Alex", "Sam's doing that, he said the small seminar room already has a projector, so we just need to check the sound system works for the video clip we want to show."]
+  ]
+}

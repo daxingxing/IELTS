@@ -1,0 +1,17 @@
+{
+  "voices": {
+    "Dr. Priya Nair": "en-US-AriaNeural"
+  },
+  "default_voice": "en-US-AriaNeural",
+  "lines": [
+    ["Dr. Priya Nair", "Good afternoon. Today I want to talk about our Urban Bee Watch project, which trains city residents to monitor wild bee populations, not honeybees specifically, but the many wild bee species that are much harder to track."],
+    ["Dr. Priya Nair", "When we launched three years ago, we hoped for about thirty participants in the first year. We actually got closer to eighty, though only around thirty of those completed the full training course."],
+    ["Dr. Priya Nair", "Volunteers are asked to set up a simple recording sheet in their own garden or balcony, noting bee visits during a fixed fifteen-minute window each week. We initially asked for a thirty-minute window, but volunteers found that too time-consuming, so we shortened it."],
+    ["Dr. Priya Nair", "One striking finding involves the red mason bee. Most guides suggest it's active mainly in April and May, but our volunteer data shows consistent activity right through until the end of June, roughly a month longer than expected."],
+    ["Dr. Priya Nair", "Because identifying wild bee species is genuinely difficult, we ask volunteers to submit a photo for any bee they can't confidently identify themselves, and one of our entomologists reviews it within a few days."],
+    ["Dr. Priya Nair", "Next year we're planning to add a mobile app for logging sightings, and we're also hoping to extend the project to two neighbouring towns."],
+    ["Dr. Priya Nair", "The project is mostly funded by a national pollinator charity, though a local garden centre chain also sponsors our free seed packets, which we give to volunteers to encourage bee-friendly planting."],
+    ["Dr. Priya Nair", "All the data we collect feeds into a national pollinator database within one month of submission, and we've already contributed to one national report on urban bee decline."],
+    ["Dr. Priya Nair", "If you'd like to get involved, sign-up forms are on the table at the back, and our next volunteer training session is on the last Sunday of next month."]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "Ms. Chen": "en-GB-SoniaNeural",
+    "Mark": "en-GB-RyanNeural"
+  },
+  "default_voice": "en-US-JennyNeural",
+  "lines": [
+    ["Ms. Chen", "Good afternoon, Green Door Lettings, this is Chen speaking."],
+    ["Mark", "Hi, I'm calling about the two-bedroom flat you have listed at Oakfield Court."],
+    ["Ms. Chen", "Yes, that one's still available. Can I take your name?"],
+    ["Mark", "It's Mark Sutton, that's S, U, T, T, O, N."],
+    ["Ms. Chen", "Thanks, Mark. So that flat is on the third floor, and the monthly rent is 950 pounds."],
+    ["Mark", "Is that furnished or unfurnished?"],
+    ["Ms. Chen", "It's partly furnished. There's a sofa and beds included, but no other furniture. Tenants usually add their own."],
+    ["Mark", "That's fine. What about the deposit?"],
+    ["Ms. Chen", "The deposit is one month's rent, so 950 pounds, held in a government-protected scheme."],
+    ["Mark", "And is parking included?"],
+    ["Ms. Chen", "There's no dedicated parking space with this flat, but there's a permit scheme for on-street parking. That's arranged separately through the council, not through us."],
+    ["Mark", "I see. Are pets allowed?"],
+    ["Ms. Chen", "Small pets are generally fine, but you'd need written permission from the landlord first. We can't guarantee it in advance."],
+    ["Mark", "Understood. What's the usual contract length?"],
+    ["Ms. Chen", "Standard contracts here are twelve months, though some landlords will consider six-month contracts at a slightly higher monthly rate."],
+    ["Mark", "Okay. When could I view it?"],
+    ["Ms. Chen", "We have a viewing slot this Thursday at 5:30 in the evening. That's the only one this week, as the current tenant is still living there."],
+    ["Mark", "I'll take that slot. Anything I need to bring?"],
+    ["Ms. Chen", "Just photo ID, and if you decide to apply, we'll need a reference from your current employer before the contract can be signed."],
+    ["Mark", "Great, thank you."],
+    ["Ms. Chen", "You're welcome. We'll see you Thursday at half past five."]
+  ]
+}

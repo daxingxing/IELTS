@@ -18,6 +18,14 @@
     ["Jack", "That'll be a joint effort, but Emma will draft the first version because her writing's tighter."],
     ["Dr. Hughes", "One more thing, timeline. You initially said six weeks for data collection, but given the camera trap change, I'd allow eight."],
     ["Emma", "We actually already revised it to eight last week, before you mentioned it."],
-    ["Dr. Hughes", "Perfect, that lines up. Just make sure the analysis stage doesn't overrun. Leave at least two weeks for that, not one as you'd planned."]
+    ["Dr. Hughes", "Perfect, that lines up. Just make sure the analysis stage doesn't overrun. Leave at least two weeks for that, not one as you'd planned."],
+    ["Dr. Hughes", "What about ethical approval? Have you submitted that yet?"],
+    ["Emma", "We submitted the application last Friday. It hasn't been approved yet, but our supervisor said applications for observational wildlife studies are usually processed within a week, so we should be fine before we start."],
+    ["Dr. Hughes", "Good. And the camera equipment, is that costing you anything?"],
+    ["Jack", "No, actually. The department's outdoor ecology fund is covering it, we just needed to fill out a short equipment request form."],
+    ["Dr. Hughes", "That's convenient. What's your backup plan if a camera gets damaged or goes missing? It does happen with garden studies."],
+    ["Emma", "We've asked to borrow two spare units from the wildlife trust, just in case, so we won't lose a whole week of data if something goes wrong with one camera."],
+    ["Dr. Hughes", "Sensible. Last thing then, how long should the final report be?"],
+    ["Jack", "We were told four thousand words originally, but the course handbook was just updated, and it's now four thousand five hundred, to match the new marking criteria."]
   ]
 }

@@ -1,14 +1,15 @@
 {
   "voices": {
-    "Dr. Alan Yates": "en-US-ChristopherNeural"
+    "Sarah": "en-GB-LibbyNeural"
   },
-  "default_voice": "en-US-ChristopherNeural",
+  "default_voice": "en-GB-LibbyNeural",
   "lines": [
-    ["Dr. Alan Yates", "Good afternoon, everyone. Thanks for coming to today's talk on citizen science and bird migration. I'm part of a research team that's been running the Coastal Bird Watch project for the past three years, and I want to share how ordinary volunteers have completely reshaped what we know about migration timing along this stretch of coastline."],
-    ["Dr. Alan Yates", "When the project started, we expected around fifty volunteers to sign up. In the end, over two hundred people registered in the first six months alone, though only about half of those actually submitted regular sightings."],
-    ["Dr. Alan Yates", "Our main method is simple. Volunteers record the date, location, and species whenever they spot a migratory bird at one of twelve official monitoring points along the coast. Originally we asked people to note the exact time of day as well, but we dropped that requirement after realizing most volunteers found it too demanding alongside everything else, and it wasn't adding much value to the analysis."],
-    ["Dr. Alan Yates", "One of the biggest surprises has been the arrival data for the Arctic tern. Textbooks generally state they arrive in early May, but our volunteer records over three years show the average arrival date is now consistently in late April, a shift we believe is linked to changing sea temperatures, though we can't rule out that our sample simply includes early scouts that professional surveys missed."],
-    ["Dr. Alan Yates", "In terms of the data quality, we were initially worried untrained volunteers might misidentify species. So we introduced a photo verification step, where any first-time sighting of a rarer species must be confirmed with a photograph before it's added to the official dataset. Common species don't need this step."],
-    ["Dr. Alan Yates", "Looking ahead, next year we plan to expand from twelve to twenty monitoring points, and we're trialling a mobile app to replace the paper logbooks most volunteers currently use, which should make submitting sightings much faster."]
+    ["Sarah", "Welcome, everyone, to your first orientation session at Elmwood Nature Reserve. I'm Sarah, and I coordinate our volunteer programme, so you'll be seeing a lot of me over the next few months."],
+    ["Sarah", "Let me start with a bit of background. The reserve covers around 40 hectares, most of which is wetland, though we do have a small area of ancient woodland to the north that's actually older than the wetland habitat. A lot of visitors assume it's the newer part, but it's the opposite."],
+    ["Sarah", "In terms of your volunteer roles, we have three main teams. The Habitat Team, who do practical conservation work like clearing paths and planting; the Survey Team, who help count and record wildlife sightings; and the Visitor Team, who staff the information point and lead guided walks. Most new volunteers start on the Habitat Team, because it doesn't require prior training, whereas the Survey Team does require you to complete a two-week species identification course first."],
+    ["Sarah", "We ask all volunteers to attend a safety briefing before their first shift. Originally this was a one-hour session, but we've extended it to ninety minutes, since we added a new section on lone-working procedures last year."],
+    ["Sarah", "For equipment, we provide gloves and high-visibility vests, but you'll need to bring your own sturdy footwear. Waterproof boots are strongly recommended given how wet the wetland paths can get, especially between October and March."],
+    ["Sarah", "One important point about parking. The main car park is for staff and visitors only. Volunteers should use the overflow car park about five minutes' walk further down the lane, it's free, but it does fill up quickly on weekend mornings."],
+    ["Sarah", "Finally, a note on the shift schedule. Habitat Team shifts run on Tuesdays and Thursdays, nine until one. Survey Team shifts are Wednesday afternoons only, from one until four. And the Visitor Team covers weekends, both Saturday and Sunday, ten until three. If you're not sure which team suits you, come and speak to me at the end of this session."]
   ]
 }

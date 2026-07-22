@@ -1,0 +1,28 @@
+{
+  "voices": {
+    "Grace": "en-GB-SoniaNeural",
+    "Mr. Bennett": "en-GB-RyanNeural"
+  },
+  "default_voice": "en-US-JennyNeural",
+  "lines": [
+    ["Grace", "Good morning, Riverside Leisure Centre, this is Grace speaking. How can I help?"],
+    ["Mr. Bennett", "Hi, I'd like some information about family swimming memberships."],
+    ["Grace", "Sure. Can I take your name first?"],
+    ["Mr. Bennett", "It's Daniel Bennett, that's B, E, double N, E, double T."],
+    ["Grace", "Thanks, Daniel. And a contact number?"],
+    ["Mr. Bennett", "0797 224 6631."],
+    ["Grace", "Great. So for family membership, we have two options. The Standard plan at 45 pounds a month, which covers two adults and up to two children, or the Premium plan at 68 pounds a month, which adds unlimited access to the gym as well as the pool."],
+    ["Mr. Bennett", "We probably just want swimming, so Standard sounds right."],
+    ["Grace", "Good choice. Now, the centre's main pool sessions for families run Monday, Wednesday and Friday, from 4 to 6 in the evening. Saturday mornings are also available, from 9 to 11, but that slot tends to be quite busy with the swimming club."],
+    ["Mr. Bennett", "We'd probably go on Wednesdays."],
+    ["Grace", "That works well. You'll also need to bring your own towels, but we do provide lockers. There's a small refundable deposit of 2 pounds for the locker key."],
+    ["Mr. Bennett", "That's fine. Do the kids need armbands or anything provided?"],
+    ["Grace", "We can provide flotation aids free of charge, but you'll need to request them at reception when you arrive, they're not available at poolside."],
+    ["Mr. Bennett", "Got it. And when could we start?"],
+    ["Grace", "The next available start date is the first of September, since we're doing pool maintenance until the end of August."],
+    ["Mr. Bennett", "Perfect, that works for us."],
+    ["Grace", "One last thing, we'll need proof of address, a utility bill or bank statement dated within the last three months, to finalise registration."],
+    ["Mr. Bennett", "No problem, I'll bring that when we come in."],
+    ["Grace", "Great, I look forward to seeing you and the family on the first of September, Daniel."]
+  ]
+}

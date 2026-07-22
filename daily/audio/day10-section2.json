@@ -1,0 +1,16 @@
+{
+  "voices": {
+    "Tom": "en-GB-RyanNeural"
+  },
+  "default_voice": "en-GB-RyanNeural",
+  "lines": [
+    ["Tom", "Hi everyone, welcome to Fairview Central Library. I'm Tom, one of the library assistants, and I'll give you a quick overview before you get your library cards."],
+    ["Tom", "Let's start with the layout. The ground floor holds fiction and children's books, and that's also where the main returns desk is. The first floor is for quiet study and our reference collection, that's non-borrowable material, so please don't try to take those upstairs books home. And in the basement, we keep the local history archive, which you can access, but only with staff assistance."],
+    ["Tom", "In terms of opening hours, we're open Monday to Friday, 9 till 8, but on weekends we close a bit earlier, 10 till 5."],
+    ["Tom", "To get a library card, you'll need proof of address, that can be a utility bill or a tenancy agreement, and it usually takes about ten minutes to process on your first visit."],
+    ["Tom", "Once you have your card, you can borrow up to eight items at a time, which was increased from six last year after member feedback."],
+    ["Tom", "Loans last for three weeks, and you can renew online up to two times, as long as no one else has reserved the item."],
+    ["Tom", "We do have a small printing charge, ten pence per page for black and white, and thirty pence for colour."],
+    ["Tom", "And finally, wifi is free throughout the building, no login needed, just connect to Fairview Library Guest."]
+  ]
+}
