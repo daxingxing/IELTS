@@ -1,0 +1,14 @@
+{
+  "voices": {
+    "Dr. Alan Yates": "en-US-ChristopherNeural"
+  },
+  "default_voice": "en-US-ChristopherNeural",
+  "lines": [
+    ["Dr. Alan Yates", "Good afternoon, everyone. Thanks for coming to today's talk on citizen science and bird migration. I'm part of a research team that's been running the Coastal Bird Watch project for the past three years, and I want to share how ordinary volunteers have completely reshaped what we know about migration timing along this stretch of coastline."],
+    ["Dr. Alan Yates", "When the project started, we expected around fifty volunteers to sign up. In the end, over two hundred people registered in the first six months alone, though only about half of those actually submitted regular sightings."],
+    ["Dr. Alan Yates", "Our main method is simple. Volunteers record the date, location, and species whenever they spot a migratory bird at one of twelve official monitoring points along the coast. Originally we asked people to note the exact time of day as well, but we dropped that requirement after realizing most volunteers found it too demanding alongside everything else, and it wasn't adding much value to the analysis."],
+    ["Dr. Alan Yates", "One of the biggest surprises has been the arrival data for the Arctic tern. Textbooks generally state they arrive in early May, but our volunteer records over three years show the average arrival date is now consistently in late April, a shift we believe is linked to changing sea temperatures, though we can't rule out that our sample simply includes early scouts that professional surveys missed."],
+    ["Dr. Alan Yates", "In terms of the data quality, we were initially worried untrained volunteers might misidentify species. So we introduced a photo verification step, where any first-time sighting of a rarer species must be confirmed with a photograph before it's added to the official dataset. Common species don't need this step."],
+    ["Dr. Alan Yates", "Looking ahead, next year we plan to expand from twelve to twenty monitoring points, and we're trialling a mobile app to replace the paper logbooks most volunteers currently use, which should make submitting sightings much faster."]
+  ]
+}
