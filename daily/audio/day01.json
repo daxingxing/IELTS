@@ -1,0 +1,23 @@
+{
+  "voices": {
+    "Dr. Hughes": "en-GB-ThomasNeural",
+    "Emma": "en-GB-SoniaNeural",
+    "Jack": "en-GB-RyanNeural"
+  },
+  "default_voice": "en-US-JennyNeural",
+  "lines": [
+    ["Dr. Hughes", "Come in, Emma, Jack. Let's talk about your urban wildlife project. How's the planning going?"],
+    ["Emma", "Quite well, actually. We've decided to focus on hedgehogs rather than foxes. There's more recent data available, and the local wildlife trust already has a monitoring scheme we can tap into."],
+    ["Dr. Hughes", "Good choice. Foxes would've meant starting your data collection from scratch. What about your research methods?"],
+    ["Jack", "We were going to do a questionnaire survey of residents, but our tutor group leader suggested that might give us biased results. People who like animals are more likely to respond. So we're switching to camera traps in gardens instead."],
+    ["Emma", "Yes, it's more time-consuming to set up, but the data will be far more objective."],
+    ["Dr. Hughes", "Sensible. Now, who's doing what? I need this clear before you start."],
+    ["Jack", "I'll handle the equipment, setting up and collecting the camera traps every week. Emma originally wanted to do that, but she's better with statistics, so she's taking on the data analysis instead."],
+    ["Emma", "And we've asked Priya, from the other tutor group, to help with the literature review, since she already read most of the key papers for her own dissertation."],
+    ["Dr. Hughes", "And the write-up?"],
+    ["Jack", "That'll be a joint effort, but Emma will draft the first version because her writing's tighter."],
+    ["Dr. Hughes", "One more thing, timeline. You initially said six weeks for data collection, but given the camera trap change, I'd allow eight."],
+    ["Emma", "We actually already revised it to eight last week, before you mentioned it."],
+    ["Dr. Hughes", "Perfect, that lines up. Just make sure the analysis stage doesn't overrun. Leave at least two weeks for that, not one as you'd planned."]
+  ]
+}

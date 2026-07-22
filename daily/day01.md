@@ -9,6 +9,11 @@
 **Section 3 · 学术讨论（Academic Discussion）**
 两名学生 Emma 和 Jack 与他们的导师 Dr. Hughes 讨论一项关于「城市野生动物保护」（urban wildlife conservation）小组研究项目的分工与进度。
 
+### 🔊 听力音频 Audio
+<audio controls src="https://raw.githubusercontent.com/daxingxing/IELTS/claude/awesome-knuth-94zwrc/daily/audio/day01.mp3"></audio>
+
+> 建议先只听音频完成解题，再对照下方文字稿核对。三个角色使用不同人声合成（Dr. Hughes / Emma / Jack），音频由 `scripts/generate_listening_audio.py` 自动生成，源脚本见 `daily/audio/day01.json`。
+
 ### 听力原文 Listening Script（模拟）
 
 > **Dr. Hughes:** Come in, Emma, Jack — let's talk about your urban wildlife project. How's the planning going?

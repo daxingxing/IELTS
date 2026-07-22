@@ -64,12 +64,27 @@ daily/
 
 1. 读取 `daily/progress.md` 的 Current Day，推进到下一天（1-10 循环）。
 2. 根据当天技能重点（见上方 10-Day Rotation）和"诊断与目标"中的薄弱点，生成一套可直接练习的题目（而非空表格模板），写入对应 `daily/dayXX.md`：
-   - **听力日**：听力场景 + 5 道选择/配对题，标注常见干扰项类型，附答案与讲解。
+   - **听力日**：听力场景 + 5 道选择/配对题，标注常见干扰项类型，附答案与讲解；同时生成可在网页播放的听力音频（见下方"听力音频自动生成"）。
    - **阅读日 / 阅读加练日**：300-400 词学术风短文 + 5 道判断/配对/填空题，附题目与原文的同义替换对照。
    - **写作 Task 1 日**：图表数据描述任务（文字呈现数据），附高分范文（含 Overview + 数据比较）。
    - **写作 Task 2 日**：大作文题目 + 范文提纲（每段按"观点-解释-例子-结果"展开）。
    - **口语日 / 口语加练日**：Part 1/2/3 各一组问题，Part 3 标注追问角度，提示分层作答。
-   - **词汇语法日**：10 个易混淆同义替换词组 + 2 道语法专项练习。
+   - **词汇语法日**：10 个易混淆同义替换词组 + 2 道语法专项训练。
    - **综合复习日**：针对诊断的 4 个问题各安排一次限时专项训练。
    - **模拟测试日**：完整全真模拟题 + 对照目标分数的复盘。
 3. 更新 `daily/progress.md` 的 Current Day 与 Last Generated，提交并推送。
+
+### 听力音频自动生成 Listening Audio Generation
+
+听力日（Day 1 / Day 7 若涉及听力）会额外生成一份真人配音的 mp3，直接嵌入 `dayXX.md`，在 GitHub 网页上即可点击播放，无需额外工具：
+
+1. 按对话内容整理出 `daily/audio/dayXX.json`（角色 → 音色映射 + 逐句台词，格式见文件内注释/示例）。
+2. 运行 `python3 scripts/generate_listening_audio.py --script daily/audio/dayXX.json --out daily/audio/dayXX.mp3`：
+   - 依赖 [`edge-tts`](https://pypi.org/project/edge-tts/)（`pip install edge-tts`）和系统 `ffmpeg`。
+   - 每个说话人使用不同音色合成，再按顺序拼接并插入停顿，输出一个 mp3。
+   - 若运行环境经由带自签名证书的出站代理（如本仓库的自动化 routine 容器），脚本会自动把代理 CA 追加进 `certifi` 的证书库，避免 TTS 请求报 SSL 校验失败。
+3. 在对应 `dayXX.md` 里插入播放器：
+   ```html
+   <audio controls src="https://raw.githubusercontent.com/daxingxing/IELTS/claude/awesome-knuth-94zwrc/daily/audio/dayXX.mp3"></audio>
+   ```
+   注意必须使用 `raw.githubusercontent.com` 的直链（而非 `github.com/.../blob/...`），播放器才能在 GitHub 网页渲染中正常出现；下载到本地或在其他 Markdown 工具中查看则只会显示为普通链接。
