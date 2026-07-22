@@ -104,6 +104,6 @@ A. Emma　B. Jack　C. Priya
 -
 
 ## 打卡 Checklist
-- [ ] 完成今日学习内容
+- [ ] 完成今日学习内容 [![▶ 播放听力音频](https://img.shields.io/badge/%E2%96%B6-%E6%92%AD%E6%94%BE%E5%90%AC%E5%8A%9B%E9%9F%B3%E9%A2%91-1f6feb)](https://raw.githubusercontent.com/daxingxing/IELTS/claude/awesome-knuth-94zwrc/daily/audio/day01.mp3)
 - [ ] 更新错题本
 - [ ] 复习昨日笔记

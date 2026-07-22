@@ -88,3 +88,7 @@ daily/
    <audio controls src="https://raw.githubusercontent.com/daxingxing/IELTS/claude/awesome-knuth-94zwrc/daily/audio/dayXX.mp3"></audio>
    ```
    注意必须使用 `raw.githubusercontent.com` 的直链（而非 `github.com/.../blob/...`），播放器才能在 GitHub 网页渲染中正常出现；下载到本地或在其他 Markdown 工具中查看则只会显示为普通链接。
+4. 在 `打卡 Checklist` 对应的打卡项后面，额外加一个小的播放徽章按钮，方便打卡时直接点开音频（GitHub 不支持自定义 JS，点击后会跳转到 mp3 直链，浏览器会用自带的极简播放器打开/自动播放，效果等同于一个"小播放按钮"）：
+   ```markdown
+   - [ ] 完成今日学习内容 [![▶ 播放听力音频](https://img.shields.io/badge/%E2%96%B6-%E6%92%AD%E6%94%BE%E5%90%AC%E5%8A%9B%E9%9F%B3%E9%A2%91-1f6feb)](https://raw.githubusercontent.com/daxingxing/IELTS/claude/awesome-knuth-94zwrc/daily/audio/dayXX.mp3)
+   ```
